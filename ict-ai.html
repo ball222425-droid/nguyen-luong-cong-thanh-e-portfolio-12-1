@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ICT-AI | Kylyp E-Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="brand">E-PORTFOLIO</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li class="dropdown">
+        <a href="academics.html" class="active">Academics ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="van.html">Văn</a></li>
+          <li><a href="ict-ai.html">ICT-AI</a></li>
+          <li><a href="stem.html">STEM</a></li>
+          <li><a href="hoa-hoc.html">Hoá học</a></li>
+          <li><a href="sinh-hoc.html">Sinh học</a></li>
+        </ul>
+      </li>
+      <li><a href="achievements.html">Achievements & Activities</a></li>
+      <li><a href="reflections.html">Reflections</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><button class="search-btn" id="openSearch">🔍</button></li>
+    </ul>
+  </nav>
+
+  <header class="hero-banner" style="background-image: url('https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1600&q=80');">
+    <h1>ICT - AI</h1>
+  </header>
+
+  <main class="container ict-wide-container">
+    <div class="project-sub-banner" style="background-image: url('https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1400&q=80');">
+      <h2>PROJECT 01: ỨNG DỤNG TRÍ TUỆ NHÂN TẠO & LẬP TRÌNH</h2>
+    </div>
+
+    <section class="glass-card ict-showcase" style="margin-bottom: 32px;">
+      <h3 class="section-title">XÂY DỰNG TRỢ LÝ HỌC TẬP THÔNG MINH & TỰ ĐỘNG HÓA</h3>
+      <ul class="info-list">
+        <li><strong>🎯 Yêu cầu dự án:</strong> Nghiên cứu và lập trình ứng dụng web Hangout – Meet and Eat (Nhóm 12.1) nhằm hỗ trợ nhóm bạn trẻ tại TP. Hồ Chí Minh lên lịch trình đi chơi, khám phá 65 địa điểm, chia ngân sách và tổ chức hoạt động nhóm thuận tiện.</li>
+        <li><strong>💻 Sản phẩm:</strong> Hệ thống đa trang (HTML/CSS/JS) gồm index.html, explore.html (bộ lọc, bản đồ TP.HCM, Lucky Wheel), hangout.html (timeline & album kỷ niệm), budget.html (tính chi phí tự động theo menu/khoảng giá & phụ phí), ai-plan.html (tạo lịch trình và so sánh 2 kết quả qua Groq API), quest.html (nhiệm vụ, huy hiệu, xuất PDF) và room.html (phòng nhóm realtime với Firebase).</li>
+        <li><strong>💡 Reflection:</strong> Qua dự án này, mình hiểu sâu hơn cách kết hợp tư duy lập trình với nhu cầu thực tế của người dùng, đồng thời rèn luyện khả năng debug, xử lý đồng bộ dữ liệu (localStorage/Firebase) và tích hợp AI.</li>
+      </ul>
+    </section>
+
+    <section class="glass-card ict-showcase" style="text-align: center;">
+     <div class="img-slider ict-slider" data-slides='[
+        {"src":"images/ict-ai-1.png","caption":"Giao diện người dùng thực tế (1/7)"},
+        {"src":"images/ict-ai-2.png","caption":"Giao diện người dùng thực tế (2/7)"},
+        {"src":"images/ict-ai-3.png","caption":"Giao diện người dùng thực tế (3/7)"},
+        {"src":"images/ict-ai-4.png","caption":"Giao diện người dùng thực tế (4/7)"},
+        {"src":"images/ict-ai-5.png","caption":"Giao diện người dùng thực tế (5/7)"},
+        {"src":"images/ict-ai-6.png","caption":"Giao diện người dùng thực tế (6/7)"},
+        {"src":"images/ict-ai-7.png","caption":"Giao diện người dùng thực tế (7/7)"}
+      ]'>
+        <button type="button" class="slider-btn prev" aria-label="Ảnh trước">‹</button>
+        <img src="images/ict-ai-1.png" alt="Kiến trúc mã nguồn & Thuật toán (1/7)">
+        <button type="button" class="slider-btn next" aria-label="Ảnh tiếp">›</button>
+        <span class="slider-counter">1 / 7</span>
+      </div>
+      <p class="slider-caption" style="color: var(--accent-cyan);">Kiến trúc mã nguồn & Thuật toán (1/7)</p>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 E-Portfolio | Nguyễn Lương Công Thành (Kylyp) - Lớp 12.1, Einstein School HCM (ESH)
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>a

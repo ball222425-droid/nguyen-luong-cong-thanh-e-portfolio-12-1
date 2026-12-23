@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Kylyp E-Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="brand">E-PORTFOLIO</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li class="dropdown">
+        <a href="academics.html">Academics ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="van.html">Văn</a></li>
+          <li><a href="ict-ai.html">ICT-AI</a></li>
+          <li><a href="stem.html">STEM</a></li>
+          <li><a href="hoa-hoc.html">Hoá học</a></li>
+          <li><a href="sinh-hoc.html">Sinh học</a></li>
+        </ul>
+      </li>
+      <li><a href="achievements.html">Achievements & Activities</a></li>
+      <li><a href="reflections.html">Reflections</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><button class="search-btn" id="openSearch">🔍</button></li>
+    </ul>
+  </nav>
+
+  <header class="hero-banner" style="background-image: url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1600&q=80');">
+    <h1>CONTACT</h1>
+  </header>
+
+  <main class="container">
+    <section class="grid-2 glass-card" style="max-width: 920px; margin: 0 auto;">
+      <div>
+        <h2 class="section-title">KẾT NỐI VỚI KYLYP</h2>
+        <p style="color: var(--text-secondary); margin-bottom: 24px;">
+          Nếu bạn muốn trao đổi về học tập, dự án công nghệ, lập trình hoặc các hoạt động tại ESH, đừng ngần ngại liên hệ với mình qua thông tin bên dưới nhé!
+        </p>
+        <ul class="info-list">
+          <li>👤 <strong>Họ và tên:</strong> Nguyễn Lương Công Thành (Kylyp)</li>
+          <li>🏫 <strong>Trường / Lớp:</strong> Lớp 12.1 — Einstein School HCM (ESH)</li>
+          <li>📧 <strong>Email:</strong> <a href="mailto:thanh.nguyen6@students.esh.edu.vn" style="color: #fff; text-decoration: underline;">thanh.nguyen6@students.esh.edu.vn</a></li>
+          <li>📱 <strong>Điện thoại:</strong> <a href="tel:0922251109" style="color: #fff; text-decoration: underline;">0922 251 109</a></li>
+        </ul>
+      </div>
+
+      <form class="glass-card" style="background: rgba(9, 13, 22, 0.6);" onsubmit="event.preventDefault(); alert('Cảm ơn bạn đã gửi lời nhắn cho Kylyp!');">
+        <h3 style="margin-bottom: 16px; color: var(--accent-cyan);">Gửi tin nhắn nhanh</h3>
+        <div style="margin-bottom: 14px;">
+          <input type="text" placeholder="Tên của bạn" required style="width:100%; padding:12px; border-radius:10px; border:1px solid #334155; background:#090d16; color:#fff;">
+        </div>
+        <div style="margin-bottom: 14px;">
+          <input type="email" placeholder="Email của bạn" required style="width:100%; padding:12px; border-radius:10px; border:1px solid #334155; background:#090d16; color:#fff;">
+        </div>
+        <div style="margin-bottom: 16px;">
+          <textarea rows="4" placeholder="Nội dung lời nhắn..." required style="width:100%; padding:12px; border-radius:10px; border:1px solid #334155; background:#090d16; color:#fff;"></textarea>
+        </div>
+        <button type="submit" style="width:100%; padding:12px; border:none; border-radius:12px; background:var(--gradient-tech); color:#090d16; font-weight:700; cursor:pointer;">GỬI TIN NHẮN</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 E-Portfolio | Nguyễn Lương Công Thành (Kylyp) - Lớp 12.1, Einstein School HCM (ESH)
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Kylyp E-Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="brand">E-PORTFOLIO</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li class="dropdown">
+        <a href="academics.html">Academics ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="van.html">Văn</a></li>
+          <li><a href="ict-ai.html">ICT-AI</a></li>
+          <li><a href="stem.html">STEM</a></li>
+          <li><a href="hoa-hoc.html">Hoá học</a></li>
+          <li><a href="sinh-hoc.html">Sinh học</a></li>
+        </ul>
+      </li>
+      <li><a href="achievements.html">Achievements & Activities</a></li>
+      <li><a href="reflections.html">Reflections</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><button class="search-btn" id="openSearch" title="Tìm kiếm">🔍</button></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Banner chủ đề Công nghệ & Tương lai -->
+  <header class="hero-banner" style="background-image: url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80');">
+    <h1>HOME</h1>
+  </header>
+
+  <main class="container">
+    <!-- Khối Chào mừng 2 cột -->
+    <section class="grid-2 glass-card">
+      <div>
+        <span style="color: var(--accent-cyan); font-weight: 600; letter-spacing: 2px;">// DIGITAL PORTFOLIO 2026</span>
+        <h2 style="font-size: 2.5rem; margin: 12px 0; line-height: 1.2;">WELCOME TO MY E-PORTFOLIO!</h2>
+        <p style="font-size: 1.35rem; color: var(--accent-cyan); font-weight: 600;">Nguyễn Lương Công Thành (Kylyp) - 12.1</p>
+        <p style="color: var(--text-secondary); margin-top: 12px;">Einstein School HCM (ESH) • Đam mê Công nghệ, Lập trình & Khám phá Tri thức.</p>
+      </div>
+      <div class="profile-img-box">
+        <!-- Bạn có thể thay link ảnh chân dung của bạn vào thẻ src bên dưới -->
+       <img src="images/avatar-kylyp.png" alt="Nguyễn Lương Công Thành - Kylyp">
+      </div>
+    </section>
+  </main>
+
+  <!-- Quote Strip -->
+  <section class="quote-strip">
+    <blockquote>"Công nghệ chỉ thực sự có ý nghĩa khi nó được dùng để nâng tầm tư duy và giải quyết những bài toán thực tế của cuộc sống."</blockquote>
+    <cite>— Kylyp (Nguyễn Lương Công Thành) —</cite>
+  </section>
+
+  <!-- Portfolio Journey Map -->
+  <section class="container">
+    <div class="map-banner">PORTFOLIO JOURNEY MAP</div>
+    <div class="journey-nodes">
+      <a href="about.html" class="journey-node">
+        <span class="node-num">01 / ABOUT ME</span>
+        <h3>Hồ sơ cá nhân</h3>
+        <p style="color: var(--text-secondary); font-size: 0.9rem; margin-top: 6px;">Khám phá sở thích Piano, Lập trình, điểm mạnh và mục tiêu đại học.</p>
+      </a>
+      <a href="academics.html" class="journey-node">
+        <span class="node-num">02 / ACADEMICS</span>
+        <h3>Hành trình học thuật</h3>
+        <p style="color: var(--text-secondary); font-size: 0.9rem; margin-top: 6px;">Các dự án nổi bật qua 5 bộ môn: Văn, ICT-AI, STEM, Hoá & Sinh.</p>
+      </a>
+      <a href="achievements.html" class="journey-node">
+        <span class="node-num">03 / ACHIEVEMENTS</span>
+        <h3>Thành tích & Hoạt động</h3>
+        <p style="color: var(--text-secondary); font-size: 0.9rem; margin-top: 6px;">Dấu ấn cuộc thi, dự án ngoại khóa và các cột mốc đáng nhớ.</p>
+      </a>
+      <a href="reflections.html" class="journey-node">
+        <span class="node-num">04 / REFLECTIONS</span>
+        <h3>Chiêm nghiệm & Liên hệ</h3>
+        <p style="color: var(--text-secondary); font-size: 0.9rem; margin-top: 6px;">Bài học trưởng thành năm lớp 12 và thông tin kết nối trực tiếp.</p>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 E-Portfolio | Nguyễn Lương Công Thành (Kylyp) - Lớp 12.1, Einstein School HCM (ESH)
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
